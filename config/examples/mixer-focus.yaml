@@ -1,0 +1,29 @@
+# KeyLab Bridge - Mixer-Focused Configuration
+# ============================================
+# Optimized for mixing workflow with enhanced visual feedback.
+
+midi:
+  auto_detect: true
+
+display:
+  show_track_names: true
+  show_vu_meters: true
+  default_brightness: 127
+  idle_timeout_seconds: 0  # Never dim during mixing
+
+leds:
+  # Bright transport indicators
+  play_color: [0, 127, 0]
+  stop_color: [127, 127, 127]
+  record_color: [127, 0, 0]
+
+  # Mixer-specific colors
+  mute_color: [127, 60, 0]     # Warm orange for mute
+  solo_color: [127, 127, 0]    # Bright yellow for solo
+  arm_color: [127, 0, 0]       # Red for record arm
+
+  # Dim background for contrast
+  default_color: [15, 15, 15]
+
+debug: false
+log_level: "INFO"

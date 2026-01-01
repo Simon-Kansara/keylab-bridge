@@ -1,0 +1,30 @@
+# KeyLab Bridge - Producer Configuration
+# =======================================
+# Balanced setup for production work with plugin control.
+# Good for working with Analog Lab and other plugins.
+
+midi:
+  auto_detect: true
+
+display:
+  show_track_names: true
+  show_vu_meters: false  # Disable to show plugin parameters instead
+  default_brightness: 100
+  idle_timeout_seconds: 180
+
+leds:
+  # Transport
+  play_color: [0, 100, 0]
+  stop_color: [100, 100, 100]
+  record_color: [127, 0, 0]
+
+  # Mixer
+  mute_color: [100, 50, 0]
+  solo_color: [100, 100, 0]
+  arm_color: [127, 0, 0]
+
+  # Slightly brighter default for studio lighting
+  default_color: [30, 30, 30]
+
+debug: false
+log_level: "INFO"

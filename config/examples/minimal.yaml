@@ -1,0 +1,21 @@
+# KeyLab Bridge - Minimal Configuration
+# ======================================
+# Basic transport-only setup with minimal features enabled.
+# Use this if you only need basic transport control.
+
+midi:
+  auto_detect: true
+
+display:
+  show_track_names: false
+  show_vu_meters: false
+  idle_timeout_seconds: 60
+
+leds:
+  play_color: [0, 127, 0]
+  stop_color: [127, 0, 0]
+  record_color: [127, 0, 0]
+  default_color: [20, 20, 20]
+
+debug: false
+log_level: "WARNING"

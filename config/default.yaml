@@ -1,0 +1,60 @@
+# KeyLab Bridge - Default Configuration
+# ======================================
+# This file contains the default settings for KeyLab Bridge.
+# Copy this file to ~/.keylab-bridge/config.yaml to customize.
+
+# MIDI Port Configuration
+# -----------------------
+midi:
+  # Port name for KeyLab mk3 DAW mode (auto-detected by default)
+  # Examples: "KeyLab mk3 DAW", "KeyLab 49 mk3 DAW", "KeyLab 61 mk3 DAW"
+  keylab_daw_port: "KeyLab mk3 DAW"
+
+  # Port name for KeyLab mk3 MIDI (for additional MIDI data)
+  keylab_midi_port: "KeyLab mk3 MIDI"
+
+  # MCU messages are sent through the DAW port
+  mcu_port: "KeyLab mk3 DAW"
+
+  # Automatically detect KeyLab ports (recommended)
+  auto_detect: true
+
+# Display Settings
+# ----------------
+display:
+  # Show track names on LCD when available
+  show_track_names: true
+
+  # Show VU meters on LCD (if supported)
+  show_vu_meters: true
+
+  # Default LCD brightness (0-127)
+  default_brightness: 127
+
+  # Seconds before LCD dims (0 to disable)
+  idle_timeout_seconds: 300
+
+# LED Color Configuration
+# -----------------------
+# Colors are specified as [R, G, B] with values 0-127
+leds:
+  # Transport button colors
+  play_color: [0, 127, 0]       # Green
+  stop_color: [127, 0, 0]       # Red
+  record_color: [127, 0, 0]     # Red
+
+  # Channel state colors
+  mute_color: [127, 80, 0]      # Orange
+  solo_color: [127, 127, 0]     # Yellow
+  arm_color: [127, 0, 0]        # Red
+
+  # Default color for inactive buttons
+  default_color: [40, 40, 40]   # Dim white
+
+# Debug Settings
+# --------------
+# Enable debug mode for verbose logging
+debug: false
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+log_level: "INFO"

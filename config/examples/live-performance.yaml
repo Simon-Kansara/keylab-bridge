@@ -1,0 +1,29 @@
+# KeyLab Bridge - Live Performance Configuration
+# ===============================================
+# High-visibility setup for stage use with bright LEDs.
+
+midi:
+  auto_detect: true
+
+display:
+  show_track_names: true
+  show_vu_meters: false
+  default_brightness: 127  # Maximum brightness
+  idle_timeout_seconds: 0  # Never dim during performance
+
+leds:
+  # Maximum brightness transport indicators
+  play_color: [0, 127, 0]       # Bright green
+  stop_color: [127, 127, 127]   # Bright white
+  record_color: [127, 0, 0]     # Bright red
+
+  # High-contrast mixer colors
+  mute_color: [127, 80, 0]      # Bright orange
+  solo_color: [127, 127, 0]     # Bright yellow
+  arm_color: [127, 20, 20]      # Bright red with slight warmth
+
+  # Medium default for pad visibility
+  default_color: [50, 50, 50]
+
+debug: false
+log_level: "WARNING"  # Minimal logging during performance
